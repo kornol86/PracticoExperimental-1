@@ -2,13 +2,13 @@ namespace Clinica
 {
     public class Paciente
     {
-        // Identificador del paciente
+        // Id dl paciente
         public int Id { get; set; }
 
-        // Nombre del paciente
+        // Nombre
         public string Nombre { get; set; }
 
-        // Edad del paciente
+        // Edad
         public int Edad { get; set; }
 
         public Paciente(int id, string nombre, int edad)

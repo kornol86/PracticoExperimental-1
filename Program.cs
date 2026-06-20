@@ -4,18 +4,18 @@
     {
         static void Main(string[] args)
         {
-            // Crea la agenda principal
+            // Crea la agenda
             Agenda agenda = new Agenda();
 
             // Carga los horarios disponibles
             agenda.CargarHorarios();
 
-            // Registra pacientes de ejemplo
-            agenda.AgregarPaciente(new Paciente(1, "Juan Pérez", 30));
-            agenda.AgregarPaciente(new Paciente(2, "María López", 25));
-            agenda.AgregarPaciente(new Paciente(3, "Carlos Gómez", 40));
+            // Pacientes de ejemplo
+            agenda.AgregarPaciente(new Paciente(1, "Gabriela Pérez", 30));
+            agenda.AgregarPaciente(new Paciente(2, "Mauricio López", 25));
+            agenda.AgregarPaciente(new Paciente(3, "Andrea Gómez", 40));
 
-            // Registra turnos de ejemplo
+            // Trnos de ejemplo
             agenda.AgendarTurno(1, "10/06/2026", "08:00");
             agenda.AgendarTurno(2, "10/06/2026", "10:00");
             agenda.AgendarTurno(3, "11/06/2026", "14:00");
@@ -25,11 +25,11 @@
             do
             {
                 // Menú principal del sistema
-                System.Console.WriteLine("CLÍNICA");
-                System.Console.WriteLine("1. Ver pacientes");
-                System.Console.WriteLine("2. Ver turnos");
-                System.Console.WriteLine("3. Buscar paciente");
-                System.Console.WriteLine("4. Ver matriz de horarios");
+                System.Console.WriteLine("---------CLÍNICA UEA FUTURO---------");
+                System.Console.WriteLine("1. Ver Pacientes");
+                System.Console.WriteLine("2. Ver Turnos");
+                System.Console.WriteLine("3. Buscar Paciente");
+                System.Console.WriteLine("4. Ver Matriz de Horarios");
                 System.Console.WriteLine("0. Salir");
                 System.Console.Write("Seleccione una opción: ");
                 string? opcionInput = System.Console.ReadLine();

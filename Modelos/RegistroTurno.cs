@@ -2,13 +2,13 @@ namespace Clinica
 {
     public struct RegistroTurno
     {
-        // Identificador del paciente atendido
+        // Id del paciente atendido
         public int IdPaciente;
 
-        // Fecha del turno
+        // Fecha 
         public string Fecha;
 
-        // Hora del turno
+        // Hora
         public string Hora;
 
         public void Mostrar()

@@ -1,0 +1,15 @@
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\bin\Debug\net10.0\AgendaTurnos.exe
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\bin\Debug\net10.0\AgendaTurnos.deps.json
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\bin\Debug\net10.0\AgendaTurnos.runtimeconfig.json
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\bin\Debug\net10.0\AgendaTurnos.dll
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\bin\Debug\net10.0\AgendaTurnos.pdb
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.AssemblyInfoInputs.cache
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.AssemblyInfo.cs
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.csproj.CoreCompileInputs.cache
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.sourcelink.json
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.dll
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\refint\AgendaTurnos.dll
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.pdb
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\AgendaTurnos.genruntimeconfig.cache
+C:\Users\MRPA\OneDrive - Universidad Estatal Amazónica\Documentos\3tercer semestre\Estructura de Datos\Proyectos C#\AgendaTurnos\obj\Debug\net10.0\ref\AgendaTurnos.dll
